@@ -5,7 +5,7 @@ My classwork from [BIMM143 at UC San diego](https://bioboot.github.io/bimm143_F2
 
 -Class 05: [Data Viz with ggplot](class05/class05)
 
--Class 06: [R functions]()
+-Class 06: [R functions](class06/class06)
 
 -Class 07: [Introduction to machine learning for Bioinformatics]()
 
