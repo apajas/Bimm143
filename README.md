@@ -27,4 +27,4 @@ My classwork from [BIMM143 at UC San diego](https://bioboot.github.io/bimm143_F2
 
 -Class 17: [Genome Informatics](class17/class17)
 
--Class 19: [Investigating Pertussis Resurgence](class19/)
+-Class 19: [Investigating Pertussis Resurgence](class19/Claass19)
